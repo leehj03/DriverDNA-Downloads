@@ -1,13 +1,22 @@
 # Driver DNA · Windows
 
-F1 25에서 브레이크를 놓고 다시 가속하는 지점이 랩마다 어떻게 달라지는지 비교해 보세요. **v0.26 공개 테스트판**은 설치나 초대코드 없이 실행할 수 있습니다.
+F1 25에서 브레이크를 놓고 다시 가속하는 지점이 랩마다 어떻게 달라지는지 비교해 보세요. **공개 테스트판**은 설치나 초대코드 없이 실행할 수 있습니다.
 
 | 다운로드 | 용도 | 압축을 풀고 실행할 파일 |
 | --- | --- | --- |
 | [**데모판 다운로드**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Demo-v026.zip) | 게임 없이 6개 서킷의 가상 기록 233랩 둘러보기 | `DriverDNA-DEMO.exe` |
-| [**친구판 다운로드**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v026.zip) | 빈 기록으로 시작해 내 주행 기록 수집하기 | `DriverDNA-FRIENDS.exe` |
+| [**친구판 v0.26.1 다운로드**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0261.zip) | 빈 기록으로 시작해 내 주행 기록 수집하기 | `DriverDNA-FRIENDS.exe` |
 
 Windows에서 ZIP을 **모두 압축 풀기**로 문서 등 쓰기 가능한 폴더에 풀고 EXE를 실행하세요. 두 판은 각각 다른 폴더에 풀어 주세요. 기본 분석에는 로그인이나 API 키가 필요 없습니다.
+
+### 친구판 v0.26.1 · 무료 계정으로 코칭받기
+
+1. 유효 랩을 기록하거나 영상을 분석하고 원하는 기록을 선택하세요. 앱에서 AI 연결을 누를 필요가 없습니다.
+2. **ChatGPT 웹 ↗**에서 주행 요약과 선호 설정을 확인하고 **복사하고 ChatGPT 열기**를 누르세요.
+3. 브라우저에서 본인 계정으로 로그인해 Ctrl+V로 붙여넣고 전송하세요. 계정별 사용 한도가 적용됩니다.
+4. 답변 전체를 복사해 앱의 열린 창에 붙여넣고 **코칭 적용**을 누르세요. 형식 오류가 뜨면 문자열 17개짜리 JSON 배열로 다시 요청하세요.
+
+직접 연결은 계정과 모델 권한에 따라 제한될 수 있습니다. 오류를 공유할 때는 앱의 오류 단계와 번호만 알려 주세요. 브라우저 인증 주소는 공유하지 마세요.
 
 ### 직접 주행할 때
 
