@@ -1,14 +1,23 @@
 # Driver DNA · F1 25 주행 분석 | Windows
 
-[**Windows 친구판 v0.48.0 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v048.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
+[**Windows 친구판 v0.54.0 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v054.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
 
 **테스터 모집 예정** · 현재 접수와 응답 수집은 진행하지 않습니다. [구형 체험판 v0.26](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Demo-v026.zip)
 
 내 주행을 기록하려면 **친구판**을 받으세요. 초대코드, GitHub 로그인, AI 결제 없이 주행 기록과 기본 분석을 사용할 수 있습니다. 데모판은 가상 233랩으로 화면을 둘러보는 이전 버전입니다. 실제 주행과 영상은 수집하지 않습니다.
 
-## v0.48 변경 및 확인 순서
+## v0.54 변경 및 확인 순서
 
-기존 설치판 v0.42에서 선택 업데이트를 켜 두었다면 주행을 마치고 앱을 다시 실행하세요. 단계별 확인은 [검수 안내](docs/check48.md)를 참고하세요.
+[새 기능 사용법과 검수 기준](docs/check54.md)
+
+- GARAGE에서 이전 세팅과 실제 적용값을 확인하고 프랙티스에서 증상을 선택해 보세요. 정상 랩을 쌓으면 직접 선택하지 않아도 자동 검토합니다.
+- DRIVER DNA에서 MDTI 4.1 변화와 같은 코너 페달 비교를 확인하세요.
+- PERFORMANCE에서 조건을 맞춘 두 랩을 선택하고 주행 라인과 반복 손실을 펼쳐 보세요.
+- RACE CRAFT에서 대결과 경기 길이별 지표를 확인하세요.
+
+### 이전 기능 안내
+
+기존 설치판 v0.42 이후 버전에서 선택 업데이트를 켜 두었다면 주행을 마치고 앱을 다시 실행하세요. 단계별 확인은 [검수 안내](docs/check48.md)를 참고하세요.
 
 - HISTORY → 기록 상태에서 누락·제외 사유와 부분 주행 그래프를 확인하세요.
 - DRIVER DNA → 조건별 차이를 열어 장비와 서킷별 점수를 비교하세요. 사용 장비를 바꿀 때 가이드에서 변경하세요.
@@ -56,7 +65,7 @@
 
 **랩 비교 예시** — 같은 경기의 미디엄 타이어 5랩과 6랩 중 빠른 쪽을 기준으로 고르세요. 분석 랩의 특정 코너에 +0.250초가 표시되면 그 구간에서 기준보다 0.25초 더 걸렸다는 뜻입니다. 제동 시작과 가속 재개 지점을 비교하고 다음 주행에서는 한 가지만 바꿔 보세요. 출발, 피트, 안전차, 무효 또는 수집이 불완전한 랩은 저장돼도 정상 랩 분석에서 제외될 수 있습니다. 코너 번호와 위치는 추정치입니다.
 
-## 4. v0.48.0에서 MDTI 읽기
+## 4. v0.54.0에서 MDTI 읽기
 
 **유형 강점과 주의점**은 네 글자 아래에서 확인하세요. 16가지 별칭은 그대로입니다. 네 글자를 바탕으로 주행 중 살펴볼 점을 제안합니다. 실제 실수를 확정하는 판정은 아닙니다. 유형 상세를 펼치면 보조 성향을 선정한 근거도 볼 수 있습니다.
 

@@ -16,4 +16,4 @@
 
 **테스터 모집 예정**　 [설문 문항](survey.md)　 [개인정보와 저장 위치](privacy.md)
 
-[v0.48 새 기능과 확인 방법](check48.md) · [설치 ZIP](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v048.zip)
+[v0.54 새 기능과 확인 방법](check54.md) · [설치 ZIP](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v054.zip)
