@@ -1,6 +1,6 @@
 # Driver DNA　/　내 주행을 읽는 법
 
-**F1 25 · Windows**　 [친구판 설치](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　 [실제 앱 화면 32초](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　 [연결과 사용법](../README.md)
+**F1 25 · Windows**　 [친구판 설치](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　 [이전 v0.42 화면 32초](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　 [연결과 사용법](../README.md)
 
 ![모의 주행의 랩 비교 화면](lap.png)
 
@@ -15,3 +15,5 @@
 영상은 가상 주행의 화면을 순서대로 보여 줍니다. 실제 경기 기록은 본인의 PC에 저장됩니다. EA 및 Formula 1과 독립적인 프로젝트이며 분석은 참고용입니다.
 
 **테스터 모집 예정**　 [설문 문항](survey.md)　 [개인정보와 저장 위치](privacy.md)
+
+[v0.48 새 기능과 확인 방법](check48.md) · [설치 ZIP](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v048.zip)
