@@ -1,16 +1,18 @@
 # Driver DNA · F1 25 주행 분석 | Windows
 
-[**Windows 친구판 v0.73 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v073.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
+[**Windows 친구판 v0.73.1 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0731.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
 
 **테스터 모집 예정** · 현재 접수와 응답 수집은 진행하지 않습니다. [구형 체험판 v0.26](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Demo-v026.zip)
 
 내 주행을 기록하려면 **친구판**을 받으세요. 초대코드, GitHub 로그인, AI 결제 없이 주행 기록과 기본 분석을 사용할 수 있습니다. 데모판은 가상 233랩으로 화면을 둘러보는 이전 버전입니다. 실제 주행과 영상은 수집하지 않습니다.
 
-## v0.73 업데이트와 첫 주행
+## v0.73.1 업데이트와 첫 주행
 
-처음 설치할 때는 위의 **Windows 친구판 설치** 파일 하나만 받으세요. 기존 설치판에서 자동 업데이트를 켰다면 주행을 마친 후 앱을 완전히 종료하고 다시 실행하세요. 창 제목에서 **0.73.0**을 확인하세요. 이전 버전이 계속 표시되면 위 설치 파일로 업데이트하세요.
+처음 설치할 때는 위의 **Windows 친구판 설치** 파일 하나만 받으세요. 기존 설치판에서 자동 업데이트를 켰다면 주행을 마친 후 앱을 완전히 종료하고 다시 실행하세요. 창 제목에서 **0.73.1**을 확인하세요. 이전 버전이 계속 표시되면 위 설치 파일로 업데이트하세요.
 
-- **설정**에서 주행 전에 차량 이름을 직접 저장하세요. 기존 미지정 기록과 계속 비교하려면 빈칸으로 두세요.
+- **DRIVER DNA**에서 MDTI 네 축의 좌우 비율을 확인하세요. 숫자는 성향의 위치이며 실력이나 정확도가 아닙니다. 물음표에 마우스를 올리면 측정 기준이 표시됩니다. **16유형 보기**에서 각 유형의 이름과 특징을 볼 수 있습니다.
+- 상단 **용어집**에서 F1 용어를 한글 또는 영어로 검색하세요. **RACE DNA**에서는 관리 점수와 추월·방어 성공률을 구분해 볼 수 있습니다.
+- F1 25 참가자 신호가 들어오면 팀 ID로 세팅 기록을 구분합니다. 같은 팀의 차량을 더 나누려면 주행 전에 **설정**에서 별칭을 저장하세요. 이전 미지정 기록은 자동으로 재분류되지 않습니다.
 - **오버레이**에서 모니터를 선택하고 미리보기를 끌어 위치를 정한 뒤 저장하세요. 기본은 꺼져 있습니다.
 - **GARAGE**에서 프랙티스 정상 3랩 후 자동 추천을 확인하세요. 증상 입력은 선택 사항입니다. 게임에서 직접 한 항목만 바꾸고 같은 타이어와 유사한 연료 조건으로 3랩 이상 더 달리면 변경 효과를 비교할 수 있습니다.
 - **PERFORMANCE**에서 같은 조건의 두 랩을 선택하면 진입·중앙·탈출 구간별 시간 차와 반복 손실을 확인할 수 있습니다. 손실 합계는 연습 참고값입니다.
