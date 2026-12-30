@@ -1,10 +1,19 @@
 # Driver DNA · F1 25 주행 분석 | Windows
 
-[**Windows 친구판 v0.54.2 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0542.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
+[**Windows 친구판 v0.60.1 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0601.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
 
 **테스터 모집 예정** · 현재 접수와 응답 수집은 진행하지 않습니다. [구형 체험판 v0.26](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Demo-v026.zip)
 
 내 주행을 기록하려면 **친구판**을 받으세요. 초대코드, GitHub 로그인, AI 결제 없이 주행 기록과 기본 분석을 사용할 수 있습니다. 데모판은 가상 233랩으로 화면을 둘러보는 이전 버전입니다. 실제 주행과 영상은 수집하지 않습니다.
+
+## v0.60.1 주행 중 상태 확인
+
+- 상단 **가이드 → 바로 옆 오버레이**에서 표시를 켜고 표시 방식, 위치, 크기, 불투명도를 선택해 저장하세요. 기본은 꺼짐입니다. 독점 전체 화면에서 보이지 않으면 테두리 없는 창 모드를 사용하세요.
+- F1 수신, 주행 수집, 파일 저장을 따로 확인하세요. 게임 연결만으로 랩 저장이 완료된 것은 아닙니다.
+- **설정 → 주행 알림 · 백그라운드 설정**에서 효과음, 휠 버튼, 트레이 최소화와 Windows 시작 옵션을 선택하세요. 음성 알림은 없습니다.
+- 전역 단축키를 켜면 Ctrl + Shift와 함께 D는 상태 확인, R은 트레이 알림, H는 오버레이 숨김과 복원입니다. 키를 변경할 수 있습니다.
+- 기존 버전에서는 최초 한 번 AI 로그인이 필요할 수 있습니다. 저장된 인증이 만료되거나 권한이 철회되면 재로그인이 필요할 수 있습니다.
+- 자동 업데이트를 켠 기존 사용자는 경기를 마치고 앱을 완전히 종료한 뒤 다시 실행하세요. Windows 로그인 시 최소화 실행을 사용하려면 최신 설치 파일로 런처도 업데이트하세요.
 
 ## v0.54.2 변경 및 확인 순서
 
