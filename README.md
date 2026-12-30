@@ -1,14 +1,16 @@
 # Driver DNA · F1 25 주행 분석 | Windows
 
-[**Windows 친구판 v0.74.0 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v074.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
+[**Windows 친구판 v0.74.1 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0741.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
 
 **테스터 모집 예정** · 현재 접수와 응답 수집은 진행하지 않습니다. [구형 체험판 v0.26](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Demo-v026.zip)
 
 내 주행을 기록하려면 **친구판**을 받으세요. 초대코드, GitHub 로그인, AI 결제 없이 주행 기록과 기본 분석을 사용할 수 있습니다. 데모판은 가상 233랩으로 화면을 둘러보는 이전 버전입니다. 실제 주행과 영상은 수집하지 않습니다.
 
-## v0.74.0 업데이트와 첫 주행
+## v0.74.1 업데이트와 첫 주행
 
-처음 설치할 때는 위의 **Windows 친구판 설치** 파일 하나만 받으세요. 기존 설치판에서 자동 업데이트를 켰다면 주행을 마친 후 앱을 완전히 종료하고 다시 실행하세요. 창 제목에서 **0.74.0**을 확인하세요. 이전 버전이 계속 표시되면 위 설치 파일로 업데이트하세요.
+MDTI 상단에 주행 유형을 바로 표시합니다. 예선과 결승에서 공통 조건으로 계산할 수 있는 항목이 생기면 **잠정** 유형을 덧붙입니다. 한쪽 기록만 있을 때는 조작 성향만 표시합니다. SESSION DNA에서 평가 범위와 근거를 확인하세요.
+
+처음 설치할 때는 위의 **Windows 친구판 설치** 파일 하나만 받으세요. 기존 설치판에서 자동 업데이트를 켰다면 주행을 마친 후 앱을 완전히 종료하고 다시 실행하세요. 창 제목에서 **0.74.1**을 확인하세요. 이전 버전이 계속 표시되면 위 설치 파일로 업데이트하세요.
 
 - **DRIVER DNA**에서 MDTI 네 축의 좌우 비율을 확인하세요. 숫자는 성향의 위치이며 실력이나 정확도가 아닙니다. 물음표에 마우스를 올리면 측정 기준이 표시됩니다. **16유형 보기**에서 각 유형의 이름과 특징을 볼 수 있습니다.
 - 상단 **용어집**에서 F1 용어를 한글 또는 영어로 검색하세요. **RACE DNA**에서는 관리 점수와 추월·방어 성공률을 구분해 볼 수 있습니다.
@@ -143,7 +145,7 @@ Windows 설정 → 앱 → 설치된 앱 → Driver DNA Friends → 제거에서
 | --- | --- |
 | 달려도 미연동 | 친구판 실행 여부, 2025 형식, IP, 앱과 게임의 포트 일치, 다른 수신 앱의 포트 점유 여부 |
 | 랩은 있는데 비교 목록에 없음 | 선택한 경기와 서킷을 확인하고 정상 랩 여부와 거리 데이터가 있는지 확인하세요. |
-| 계속 예선·결승 비교 중 | 같은 경기 환경에서 예선 푸시랩과 결승 정상 랩을 기록하세요. 상대 차량의 연료·타이어·랩타임이 수신되지 않으면 종합 비교가 제한될 수 있습니다. |
+| 예선·결승 유형이 없거나 잠정으로 표시됨 | 같은 경기 환경에서 예선 푸시랩과 결승 정상 랩을 기록하세요. 상대 차량의 연료·타이어·랩타임이 수신되지 않으면 종합 비교가 제한될 수 있습니다. |
 | 저장 잠금 메시지 | 이전 버전과 중복 실행한 창을 정상 종료한 후 다시 실행하세요. |
 | 오류를 제보하고 싶음 | 앱 버전, 화면 이름, 서킷, 경기 종류, 오류 번호와 발생 순서를 알려 주세요. 인증 정보와 개인 폴더 경로는 가려 주세요. |
 
