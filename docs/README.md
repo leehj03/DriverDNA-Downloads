@@ -16,4 +16,4 @@
 
 **테스터 모집 예정**　 [설문 문항](survey.md)　 [개인정보와 저장 위치](privacy.md)
 
-[v0.87.5 업데이트와 첫 주행](../README.md) · [v0.54.2 새 기능과 확인 방법](check542.md) · [설치 ZIP](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0875.zip)
+[v0.87.6 업데이트와 첫 주행](../README.md) · [v0.54.2 새 기능과 확인 방법](check542.md) · [설치 ZIP](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0876.zip)
