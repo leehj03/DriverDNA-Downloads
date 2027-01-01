@@ -1,14 +1,18 @@
 # Driver DNA · F1 25 주행 분석 | Windows
 
-[**Windows 친구판 v0.87.8 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0878.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
+[**Windows 친구판 v0.87.9 설치**](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Setup.exe)　·　[ZIP으로 받기](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Friends-v0879.zip)　·　[소개](docs/)　·　[32초 데모](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/demo.mp4)　·　[개인정보 안내](docs/privacy.md)　·　[설문 미리보기](docs/survey.md)
 
 **테스터 모집 예정** · 현재 접수와 응답 수집은 진행하지 않습니다. [구형 체험판 v0.26](https://github.com/leehj03/DriverDNA-Downloads/raw/refs/heads/main/DriverDNA-Demo-v026.zip)
 
 내 주행을 기록하려면 **친구판**을 받으세요. 초대코드, GitHub 로그인, AI 결제 없이 주행 기록과 기본 분석을 사용할 수 있습니다. 데모판은 가상 233랩으로 화면을 둘러보는 이전 버전입니다. 실제 주행과 영상은 수집하지 않습니다.
 
-## v0.87.8 업데이트와 첫 주행
+## v0.87.9 업데이트와 첫 주행
 
-- 앱을 켠 직후 GARAGE가 0랩으로 나오던 문제를 고쳤습니다. 게임 신호를 받기 전에는 마지막으로 달린 차의 값을 보여 주고, 신호가 오면 지금 차로 바뀝니다.
+- 피트에 들어가면 SETUP SIGNALS가 0랩, 미수집으로 바뀌던 문제를 고쳤습니다. 같은 차와 같은 세팅으로 달린 정상 랩이 1개라도 있으면 값을 계속 보여 줍니다.
+- GARAGE에서 추천값을 적용하면 다음 추천이 곧바로 한 단계씩 더 움직이던 문제를 고쳤습니다. 새 세팅으로 정상 3랩을 달린 뒤에 다음 추천이 나옵니다.
+- 세팅을 바꾸면 이전 세팅 값과 비교해 보여 주고, 값이 없으면 이유를 더 자세히 표시합니다.
+- 결승 마지막 랩이 기록에서 빠지던 문제를 고쳤습니다. 새로 달린 결승부터 적용됩니다.
+- v0.87.8부터 앱을 켠 직후 GARAGE가 0랩으로 나오던 문제를 고쳤습니다. 게임 신호를 받기 전에는 마지막으로 달린 차의 값을 보여 주고, 신호가 오면 지금 차로 바뀝니다.
 - GARAGE에 어느 차와 세팅의 값인지, 값이 없으면 왜 없는지 표시합니다.
 - v0.87.7부터 **60Hz 정밀 기록이 기본으로 켜집니다.** 새로 설치한 경우와 이 설정을 바꾼 적이 없는 경우에 켜지고, 직접 끈 설정은 그대로 유지합니다. 끄려면 **메뉴 → 설정 → 60Hz 정밀 기록 저장**의 체크를 푸세요.
 - 디스크 여유가 1GB보다 적으면 60Hz 기록만 쉽니다. 일반 주행 기록은 계속 저장합니다.
@@ -63,7 +67,7 @@ PERFORMANCE에서 주행 조작 분석과 경기 운영 분석을 구분해 확�
 
 네 글자 위에 예선과 결승의 강점을 5단계로 표시합니다. 두 점수의 차이가 2점 이하면 균형형, 2점 초과 6점 이하면 높은 쪽의 중심형, 6점을 넘으면 특화형입니다. 표본이 적으면 잠정 표시를 붙입니다. 예선과 결승을 공통 조건에서 모두 평가할 수 있어야 유형을 표시합니다. 부분 점수는 서로 다른 항목으로 계산될 수 있어 참고용으로만 활용하세요. SESSION DNA에서 평가 범위와 근거를 확인하세요.
 
-처음 설치할 때는 위의 **Windows 친구판 설치** 파일 하나만 받으세요. 기존 설치판에서 자동 업데이트를 켰다면 주행을 마친 후 앱을 완전히 종료하고 다시 실행하세요. 앱 창 제목에서 **0.87.8**을 확인하세요. 이전 버전이 계속 표시되면 위 설치 파일로 업데이트하세요.
+처음 설치할 때는 위의 **Windows 친구판 설치** 파일 하나만 받으세요. 기존 설치판에서 자동 업데이트를 켰다면 주행을 마친 후 앱을 완전히 종료하고 다시 실행하세요. 앱 창 제목에서 **0.87.9**을 확인하세요. 이전 버전이 계속 표시되면 위 설치 파일로 업데이트하세요.
 
 - **DRIVER DNA**에서 DRIVER MBTI 네 축의 좌우 비율을 확인하세요. 숫자는 성향의 위치이며 실력이나 정확도가 아닙니다. 물음표에 마우스를 올리면 측정 기준이 표시됩니다. **16유형 전체 보기**에서 각 유형의 이름과 특징을 볼 수 있습니다.
 - 상단 **메뉴 → 용어집**에서 F1 용어를 한글 또는 영어로 검색하세요. **RACE DNA**에서는 관리 점수와 추월·방어 성공률을 구분해 볼 수 있습니다.
